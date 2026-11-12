@@ -23,6 +23,7 @@ install(PROGRAMS
   scripts/rpm_pub.py
   scripts/speed_calc.py
   scripts/service_server.py
+  scripts/service_client.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
