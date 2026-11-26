@@ -28,6 +28,7 @@ install(PROGRAMS
   scripts/speed_calc.py
   scripts/service_server.py
   scripts/service_client.py
+  scripts/turn_camera_server.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

@@ -16,6 +16,10 @@ class TurnCamerakServer(Node):
         
     def return_image(self, request, response):
         image = self.get_image(request.degree_turn)
+        image_msg = CvBridge().cv2_to_imgmsg(image)
+        
+        response.image = image_msg
+        return response
         
     def get_image(self, angle):
         closest_angle = min(self.available_angles, key=lambda x:abs(x-angle))
