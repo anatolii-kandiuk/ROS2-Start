@@ -8,7 +8,7 @@ from rclpy.node import Node
 from first_ros2_pkg.srv import TurnCamera
 from cv_bridge import CvBridge
 
-class OddEvenCheckServer(Node):
+class TurnCamerakServer(Node):
     def __init__(self):
         super().__init__("turn_camera_service_server_node")
         self.available_angles = [-30, -15, 0, 15, 30]
