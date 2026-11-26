@@ -29,6 +29,7 @@ install(PROGRAMS
   scripts/service_server.py
   scripts/service_client.py
   scripts/turn_camera_server.py
+  scripts/turn_camera_client.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
