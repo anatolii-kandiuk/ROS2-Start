@@ -33,7 +33,7 @@ class TurnCamerakServer(Node):
         
 def main(args=None):
     rclpy.init()
-    server_node = OddEvenCheckServer()
+    server_node = TurnCamerakServer()
     print("Turn Camera Server Node running...")
 
     try:
