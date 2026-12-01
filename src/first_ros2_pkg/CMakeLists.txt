@@ -11,12 +11,14 @@ find_package(ament_cmake_python REQUIRED)
 find_package(rclpy REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
 find_package(sensor_msgs REQUIRED)
+find_package(geometry_msgs REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/OddEvenCheck.srv"
   "srv/TurnCamera.srv"
+  "action/Navigate.action"
   DEPENDENCIES
-  sensor_msgs
+  sensor_msgs geometry_msgs
 )
 
 ament_python_install_package(scripts)
