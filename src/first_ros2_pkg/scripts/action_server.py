@@ -12,8 +12,13 @@ class NavigateActionServer(Node):
         self._action_server = ActionServer(self, Navigate, 'navigate', self.navigate_callback)
         
     def navigate_callback(self, goal_handle):
-        pass
+        print('Received Goal')
         
+        robot_goal_point = [goal_handle.request.goal_point.x,
+                            goal_handle.request.goal_point.y,
+                            goal_handle.request.goal_point.z]
+        
+        print("Goal Point: " + str(robot_goal_point))
         
 def main(args=None):
     rclpy.init()
